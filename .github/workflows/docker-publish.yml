@@ -97,7 +97,7 @@ jobs:
 
       - name: Compute tags and labels
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           # metadata-action lowercases the image name, which GHCR requires
           # (the repository is OptionChain-Simulator).
