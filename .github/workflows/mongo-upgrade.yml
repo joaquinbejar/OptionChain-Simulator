@@ -43,7 +43,7 @@ jobs:
     name: Upgrade on a persisted volume
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # The base commit is needed to tell a MongoDB bump from any other
           # compose change.
