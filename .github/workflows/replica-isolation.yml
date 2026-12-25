@@ -41,7 +41,7 @@ jobs:
     name: A replica reports its own broken dependency
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Built here rather than inside the script so the build is a step of its
       # own in the log: a compile error is then a build failure rather than a
